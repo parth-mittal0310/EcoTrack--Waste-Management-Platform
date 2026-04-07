@@ -6,7 +6,6 @@ A Smart Waste Segregation and Recycling Management Platform
 This project implements a basic Waste Segregation and Recycling Management System (WSRMS). The system aims to efficiently manage waste information, user data, and recycling notifications.
 System Overview
 
-https://youtu.be/76pSwdEtiqY -->Demo 
 
 # The WSRMS consists of the following key components:
  
@@ -29,9 +28,3 @@ Emails are sent using the SMTP protocol.
 
 This system aims to streamline waste management processes, improve recycling efficiency, and facilitate communication between waste producers and recyclers.
 
-# Technologies Used
-
-Database management for waste information storage
-User authentication system
-SMTP protocol for email communications
-Distance calculation algorithms (for determining proximity to recyclers)
